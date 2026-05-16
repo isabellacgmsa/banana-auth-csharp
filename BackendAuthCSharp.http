@@ -1,0 +1,6 @@
+@BackendAuthCSharp_HostAddress = http://localhost:5143
+
+GET {{BackendAuthCSharp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
